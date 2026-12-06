@@ -21,7 +21,11 @@ If you add a page, add it to `sitemap.xml` and to `PAGES` in `tests/site_check.p
 
 ## Design
 
-The home page is styled with [Basecoat](https://github.com/hunvreus/basecoat) (MIT, © 2025 Ronan Berder),
+Both pages are styled with [Basecoat](https://github.com/hunvreus/basecoat) (MIT, © 2025 Ronan Berder),
 shadcn/ui-style components for plain HTML. It loads as one pinned CSS file from the jsDelivr CDN, with no build step
 and no JavaScript. The `integrity` hash makes the browser refuse the file if it ever changes. To upgrade, change the
 version in `index.html` and update the hash. The layout uses direction-aware CSS, so it also works right-to-left (`dir="rtl"`).
+
+Interface review (December 2026) used the `better-interface` and `better-layout` skills from
+[jakubkrehel/skills](https://github.com/jakubkrehel/skills) (MIT, © 2026 Jakub Krehel): darker focus rings,
+readable footer contrast, body line height 1.6, the privacy page moved onto the same layout, and an RTL check.
